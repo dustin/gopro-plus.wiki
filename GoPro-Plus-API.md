@@ -8,7 +8,7 @@ Much of the GoPro Plus API has been figured out so far.  There's a lot you can d
 * * Modify
 * * Delete
 * * Download
-* * Upload
+* * [Upload](Upload)
 
 ## Understood, but not implemented
 
